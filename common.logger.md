@@ -1,7 +1,5 @@
 <!-- markdownlint-disable -->
 
-<a href="../../src/common/logger.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
-
 # <kbd>module</kbd> `common.logger`
 
 
@@ -9,8 +7,6 @@
 
 
 ---
-
-<a href="../../src/common/logger.py#L4"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `setup_logger`
 
