@@ -4,7 +4,7 @@
 
 ## Modules
 
-- [`common`](./common.md#module-common)
+- [`common`](common.md#module-common)
 - [`common.Singleton`](./common.Singleton.md#module-commonsingleton)
 - [`common.enum`](./common.enum.md#module-commonenum)
 - [`common.logger`](./common.logger.md#module-commonlogger)
